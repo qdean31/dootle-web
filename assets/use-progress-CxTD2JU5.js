@@ -1,0 +1,1 @@
+import{N as e,fo as t,po as n}from"./index-IZ4kDpiU.js";var r=n(t(),1);function i(){return(0,r.useSyncExternalStore)(e.subscribe,e.getVersion)}export{i as t};

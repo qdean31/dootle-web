@@ -1,0 +1,1 @@
+import{Xt as e,uo as t}from"./index-IZ4kDpiU.js";var n=t();function r({label:t=`Loading…`}){return(0,n.jsxs)(`div`,{className:`flex min-h-[50dvh] items-center justify-center gap-2 text-muted-foreground`,role:`status`,children:[(0,n.jsx)(e,{}),t]})}export{r as t};

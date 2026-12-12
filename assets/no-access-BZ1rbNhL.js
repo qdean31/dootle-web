@@ -1,0 +1,1 @@
+import{Jt as e,Kt as t,Wt as n,qt as r,uo as i}from"./index-IZ4kDpiU.js";var a=i();function o(){return(0,a.jsx)(n,{className:`min-h-[50dvh]`,children:(0,a.jsxs)(r,{children:[(0,a.jsx)(e,{children:`You don't have access to this page`}),(0,a.jsx)(t,{children:`Ask your organization's administrator if you think you should.`})]})})}export{o as t};

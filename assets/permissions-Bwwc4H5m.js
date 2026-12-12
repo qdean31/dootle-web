@@ -1,0 +1,1 @@
+var e=e=>e.role===`teacher`||e.isAdmin,t=e=>!!(e.org&&(e.isOrgAdmin||e.adminSchools.length));function n(n){let r=n.isAdmin,i=t(n);return{classes:e(n),organizations:r,schools:r||i,teachers:r||i,students:r||i||e(n),reports:r||i,activity:r||!!(n.org&&n.isOrgAdmin)}}export{e as n,t as r,n as t};

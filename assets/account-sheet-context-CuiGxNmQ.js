@@ -1,0 +1,1 @@
+import{fo as e,po as t}from"./index-IZ4kDpiU.js";var n=t(e(),1),r=(0,n.createContext)(()=>{}),i=()=>(0,n.useContext)(r);export{i as n,r as t};

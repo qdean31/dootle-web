@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Microsoft sends people back here after signing in. MSAL v5 needs this
+       page to pass the result back to the app. Keep the title static. -->
+  <title>Signing in</title>
+</head>
+<body>
+  <p>Signing in…</p>
+  <script src="msal/msal-redirect-bridge.min.js?v=9d7c84b-202612121253"></script>
+  <script>
+    msalRedirectBridge.broadcastResponseToMainFrame().catch(function (err) {
+      console.error(err);
+      document.body.textContent = "Sign-in didn't finish. Close this tab and try again.";
+    });
+  </script>
+</body>
+</html>

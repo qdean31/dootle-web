@@ -1,0 +1,1 @@
+import{O as e,Pa as t,uo as n}from"./index-IZ4kDpiU.js";import{t as r}from"./dashboard-nav-C40HShUX.js";import{t as i}from"./permissions-Bwwc4H5m.js";var a=n();function o(){let{user:n}=e(),o=n?r(i(n)):null;return o?(0,a.jsx)(t,{to:o,replace:!0}):(0,a.jsx)(t,{to:`/`,replace:!0})}export{o as component};

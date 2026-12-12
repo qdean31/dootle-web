@@ -1,0 +1,1 @@
+import{J as e,K as t,L as n,R as r,W as i}from"./index-IZ4kDpiU.js";import{i as a}from"./theme-BUxbADC2.js";import{t as o}from"./curriculum-4xotz4oh.js";function s(){return r().map(r=>({id:r,title:e(r),group:n(r),color:a[n(r)],levels:Array.from({length:i(r)},(e,n)=>t(r,n)),curriculum:o[r]}))}export{s as t};
