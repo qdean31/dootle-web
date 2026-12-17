@@ -1,0 +1,1 @@
+import{St as e,Tt as t,bt as n,mt as r,pt as i}from"./index-DOfWIaR6.js";import{i as a}from"./theme-BW_MImTg.js";import{t as o}from"./curriculum-DBJ-1wid.js";function s(){return r().map(r=>({id:r,title:t(r),group:i(r),color:a[i(r)],levels:Array.from({length:n(r)},(t,n)=>e(r,n)),curriculum:o[r]}))}export{s as t};

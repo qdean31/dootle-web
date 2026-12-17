@@ -1,0 +1,1 @@
+import{bo as e,wo as t,xo as n}from"./index-DOfWIaR6.js";function r(r){let i=t();return n(i.stores.location,e(r,i))}export{r as t};

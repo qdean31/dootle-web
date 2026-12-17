@@ -1,0 +1,1 @@
+import{Li as e,Xo as t,Yo as n}from"./index-DOfWIaR6.js";var r=t(n(),1).forwardRef(function(t,n){let{className:r,render:i,orientation:a=`horizontal`,style:o,...s}=t;return e(`div`,t,{state:{orientation:a},ref:n,props:[{role:`separator`,"aria-orientation":a},s]})});export{r as t};

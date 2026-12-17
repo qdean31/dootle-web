@@ -1,0 +1,1 @@
+import{Dn as e,En as t,On as n,qo as r,wn as i}from"./index-DOfWIaR6.js";var a=r();function o(){return(0,a.jsx)(i,{className:`min-h-[50dvh]`,children:(0,a.jsxs)(e,{children:[(0,a.jsx)(n,{children:`You don't have access to this page`}),(0,a.jsx)(t,{children:`Ask your organization's administrator if you think you should.`})]})})}export{o as t};

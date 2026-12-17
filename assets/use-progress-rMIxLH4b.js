@@ -1,0 +1,1 @@
+import{Xo as e,Yo as t,lt as n}from"./index-DOfWIaR6.js";var r=e(t(),1);function i(){return(0,r.useSyncExternalStore)(n.subscribe,n.getVersion)}export{i as t};

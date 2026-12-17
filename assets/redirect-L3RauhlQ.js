@@ -1,0 +1,1 @@
+import{Xo as e,Yo as t,_o as n}from"./index-DOfWIaR6.js";var r=e(t(),1);function i({to:e}){let t=n();return(0,r.useEffect)(()=>{t({to:e,replace:!0})},[t,e]),null}export{i as t};
