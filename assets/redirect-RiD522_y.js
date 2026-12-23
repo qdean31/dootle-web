@@ -1,0 +1,1 @@
+import{cs as e,ko as t,ss as n}from"./index-BpWv_Tv8.js";var r=e(n(),1);function i({to:e}){let n=t();return(0,r.useEffect)(()=>{n({to:e,replace:!0})},[n,e]),null}export{i as t};

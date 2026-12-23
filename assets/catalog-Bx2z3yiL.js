@@ -1,0 +1,1 @@
+import{At as e,Et as t,_t as n,vt as r,wt as i}from"./index-BpWv_Tv8.js";import{i as a}from"./theme-BRTdz49b.js";import{t as o}from"./curriculum-Cq_EHheN.js";function s(){return r().map(r=>({id:r,title:e(r),group:n(r),color:a[n(r)],levels:Array.from({length:i(r)},(e,n)=>t(r,n)),curriculum:o[r]}))}export{s as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./redirect-RiD522_y.js";import{t}from"./dashboard-nav-DToO7x95.js";import{t as n}from"./permissions-Bwwc4H5m.js";import{R as r,as as i}from"./index-BpWv_Tv8.js";var a=i();function o(){let{user:i}=r(),o=i?t(n(i)):null;return o?(0,a.jsx)(e,{to:o}):(0,a.jsx)(e,{to:`/`})}export{o as component};

@@ -1,0 +1,1 @@
+import{cs as e,pt as t,ss as n}from"./index-BpWv_Tv8.js";var r=e(n(),1);function i(){return(0,r.useSyncExternalStore)(t.subscribe,t.getVersion)}export{i as t};

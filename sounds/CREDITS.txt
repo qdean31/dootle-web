@@ -1,0 +1,12 @@
+Instrument samples
+
+These recordings come from the Fluid R3 General MIDI SoundFont by Frank Wen,
+as rendered to MP3 by the midi-js-soundfonts project
+(https://github.com/gleitz/midi-js-soundfonts).
+
+They are licensed under the Creative Commons Attribution 3.0 licence:
+https://creativecommons.org/licenses/by/3.0/
+
+Each folder holds one instrument; each file is one note, named by its MIDI
+number (33 = A1 up to 96 = C7, every three semitones). The files are the
+originals, unchanged.

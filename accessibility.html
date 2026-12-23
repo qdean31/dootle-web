@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dootle · Accessibility</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    body { margin: 0; background: #f5f2eb; color: #1f2a44; font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    a { color: #3b33c9; text-decoration: underline; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid #4f46e5; outline-offset: 2px; border-radius: 2px; }
+    .skip { position: absolute; left: -999px; top: 0.5rem; background: #fff; padding: 0.5rem 1rem; border-radius: 6px; }
+    .skip:focus { left: 0.5rem; }
+    header, main { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+    header { padding-top: 1.5rem; }
+    .brand { margin: 0; font-weight: 800; }
+    h1 { margin: 0.25rem 0 1rem; font-size: 2rem; line-height: 1.2; }
+    h2 { margin-top: 2rem; font-size: 1.35rem; }
+    li { margin-bottom: 0.4rem; }
+    .updated { color: #555b6e; }
+    .summary { background: #fff; border: 2px solid #e1dbcf; border-radius: 18px; padding: 0.5rem 1.5rem; }
+    main { padding-bottom: 3rem; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <p class="brand"><a href="./">Dootle</a></p>
+    <h1>Accessibility</h1>
+  </header>
+  <main id="main">
+    <p class="updated">Last reviewed: December 12, 2026</p>
+
+    <p>
+      Dootle is a free music theory practice site for students in Ontario, made by Mr. Quillan Dean, a music
+      teacher. It is meant for every student, including students with disabilities. This page explains how
+      Dootle meets Ontario's accessibility rules, what still has limits, and how to ask for help or another
+      format.
+    </p>
+
+    <section class="summary" aria-labelledby="standard-title">
+      <h2 id="standard-title">The standard Dootle follows</h2>
+      <p>
+        Dootle is built to meet the <a href="https://www.w3.org/TR/WCAG20/">Web Content Accessibility Guidelines
+        (WCAG) 2.0, Level AA</a>, the standard Ontario's <a href="https://www.ontario.ca/laws/regulation/110191">Integrated
+        Accessibility Standards</a> (under the Accessibility for Ontarians with Disabilities Act, AODA) set for
+        school boards' websites and web content. It also aims to meet WCAG 2.1 Level AA.
+      </p>
+    </section>
+
+    <h2>What Dootle does</h2>
+    <ul>
+      <li><strong>Keyboard:</strong> everything works without a mouse. Every question can be answered with keys (letters A to G, numbers, arrows or Space), and <kbd>?</kbd> opens a hint. The teacher dashboard has a "Skip to main content" link.</li>
+      <li><strong>Screen readers:</strong> buttons, levels, progress bars and dialogs are labelled. Feedback ("Correct!", "Not quite…") and hints are announced. Each drawing of music is described (for example "Treble clef staff, 1 note") without giving away the answer.</li>
+      <li><strong>Colour and contrast:</strong> text meets WCAG contrast ratios. Right and wrong answers are always said in words, not only shown in green or red.</li>
+      <li><strong>Zoom and screen size:</strong> pages work zoomed to 200% and on phones, tablets and computers. Music drawings scale with the page.</li>
+      <li><strong>Time:</strong> questions have no time limit. After a wrong answer, the explanation stays until you choose Next.</li>
+      <li><strong>Motion and sound:</strong> animations are reduced when your device asks for reduced motion. Nothing plays sound until you start a round or press Play.</li>
+      <li><strong>Learning supports:</strong> every level has a short lesson you can reopen any time, and a hint for every question.</li>
+    </ul>
+
+    <h2>Known limits</h2>
+    <p>Some skills test a sense or ability directly, so they can't be fully changed without changing what they teach:</p>
+    <ul>
+      <li><strong>Listening skills</strong> (Ear Training, Instrument Sounds, Rhythm Listening) need hearing: the sound is the question.</li>
+      <li><strong>Reading notes and rhythms</strong> asks students to read printed music. A screen reader describes each drawing, but not the note names, since those are the answer.</li>
+      <li><strong>Rhythm Reading</strong> is played in time with a metronome. The tempo can be slowed to 48 beats per minute, and "Hear it" plays the bar first.</li>
+    </ul>
+    <p>
+      Teachers can choose which skills and levels each student is assigned, so a student can work on the
+      skills that suit them. If something here gets in your way, please tell us (below): we will help, and
+      we'll fix what we can.
+    </p>
+
+    <h2>Other formats and communication supports</h2>
+    <p>
+      You can ask for any Dootle lesson, question set or information page in another format, such as large
+      print, plain text for a screen reader or braille display, or described music, or for help in another way
+      that works for you. There is no cost. We'll talk with you about what works best and provide it as soon as
+      we can.
+    </p>
+
+    <h2 id="feedback">Feedback and requests</h2>
+    <p>Tell us about a barrier, ask for another format, or give any feedback about accessibility in whatever way suits you:</p>
+    <ul>
+      <li>Email Mr. Dean at <a href="mailto:deanqui@bwdsb.on.ca?subject=Dootle%20accessibility">deanqui@bwdsb.on.ca</a></li>
+      <li>Tell your teacher or your school, who will pass it on</li>
+    </ul>
+    <p>
+      You can send feedback in any format. We'll reply within five school days and tell you what we'll do
+      about it. Your school board's own accessibility policy and feedback process also apply.
+    </p>
+
+    <p><a href="privacy.html">Privacy notice</a> · <a href="./">Back to Dootle</a></p>
+  </main>
+</body>
+</html>

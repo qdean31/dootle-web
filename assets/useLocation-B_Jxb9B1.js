@@ -1,0 +1,1 @@
+import{Io as e,Mo as t,No as n}from"./index-BpWv_Tv8.js";function r(r){let i=e();return n(i.stores.location,t(r,i))}export{r as t};

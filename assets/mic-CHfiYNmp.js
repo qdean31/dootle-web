@@ -1,0 +1,20 @@
+import{Xr as e,_o as t,a as n,n as r}from"./index-BpWv_Tv8.js";var i={name:`mic`,size:24,node:[[`path`,{d:`M12 19v3`,key:`npa21l`}],[`path`,{d:`M19 10v2a7 7 0 0 1-14 0v-2`,key:`1vc78b`}],[`rect`,{x:`9`,y:`2`,width:`6`,height:`13`,rx:`3`,key:`s6n7sd`}]]};i.node;var a=e(i),o=.15,s=2200;function c(e,t,n=o){let r=e.length>>1,i=Math.max(2,Math.floor(t/s)),a=Math.min(r,Math.ceil(t/95));if(a<=i+2)return null;let c=new Float32Array(a+1);for(let t=1;t<=a;t++){let n=0;for(let i=0;i<r;i++){let r=e[i]-e[i+t];n+=r*r}c[t]=n}c[0]=1;let l=0;for(let e=1;e<=a;e++)l+=c[e],c[e]=l>0?c[e]*e/l:1;let u=-1;for(let e=i;e<a;e++)if(c[e]<n){for(;e+1<a&&c[e+1]<c[e];)e++;u=e;break}if(u<0)return null;let d=c[u-1],f=c[u],p=c[u+1],m=d-2*f+p,h=m===0?0:.5*(d-p)/m,g=t/(u+Math.max(-1,Math.min(1,h)));return g<95||g>2200?null:{hz:g,clarity:1-f}}function l(e){let t=0;for(let n=0;n<e.length;n++)t+=e[n]*e[n];return Math.sqrt(t/e.length)}function u(e){let t=69+12*Math.log2(e/440),n=Math.round(t);return{midi:n,cents:Math.round((t-n)*100)}}function d(e,t){let n=((e-t)%12+12)%12;return n<6?t+n:t+n-12}function f(e,t,n){return e.some(e=>e.pitch===t&&e.from-.05<=n&&n<=e.to)}var p=.01,m=.8,h=class{constructor(e){t(this,`hopS`,void 0),t(this,`current`,null),t(this,`candidate`,null),t(this,`count`,0),t(this,`peak`,0),t(this,`dipped`,!1),this.hopS=e}feed(e,t){let n=e&&t>=.01&&e.clarity>=.8?u(e.hz).midi:null;if(n===null)return this.candidate=null,this.count=0,t<.01&&(this.current=null,this.peak=0),null;if(this.current!==null){if(t<this.peak*.35)return this.dipped=!0,this.candidate=null,this.count=0,null;if(n===this.current&&!this.dipped)return this.peak=Math.max(this.peak,t),this.candidate=null,this.count=0,null}return n===this.candidate?this.count++:(this.candidate=n,this.count=1),this.count<3?null:(this.current=n,this.peak=t,this.dipped=!1,this.candidate=null,this.count=0,{midi:n,ago:2*this.hopS})}reset(){this.current=this.candidate=null,this.count=0,this.peak=0,this.dipped=!1}},g=2048,_=512,v=`
+class DootleMic extends AudioWorkletProcessor {
+  constructor() { super(); this.buf = new Float32Array(${g}); this.fill = 0; this.since = 0; }
+  process(inputs) {
+    const ch = inputs[0] && inputs[0][0];
+    if (!ch) return true;
+    const n = ch.length, buf = this.buf;
+    buf.copyWithin(0, n);
+    buf.set(ch, buf.length - n);
+    this.fill = Math.min(buf.length, this.fill + n);
+    this.since += n;
+    if (this.fill === buf.length && this.since >= ${_}) {
+      this.since = 0;
+      this.port.postMessage(buf.slice());
+    }
+    return true;
+  }
+}
+registerProcessor("dootle-mic", DootleMic);
+`;function y(e){var t;let n=e instanceof DOMException?e.name:``;return n===`NotAllowedError`||n===`SecurityError`?`The microphone isn't allowed. Allow it in the browser's address bar to play into it.`:n===`NotFoundError`||n===`OverconstrainedError`?`No microphone was found.`:typeof navigator>`u`||!((t=navigator.mediaDevices)!=null&&t.getUserMedia)?`This browser can't listen through a microphone.`:`The microphone couldn't start.`}var b=null;async function x(e,t){var i;if(!((i=navigator.mediaDevices)!=null&&i.getUserMedia))throw Error(`no getUserMedia`);let a=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:!0,noiseSuppression:!1,autoGainControl:!1}}),o=r();try{if(!b){let e=URL.createObjectURL(new Blob([v],{type:`text/javascript`}));b=o.audioWorklet.addModule(e).finally(()=>URL.revokeObjectURL(e)),b.catch(()=>b=null)}await b}catch(e){for(let e of a.getTracks())e.stop();throw e}let s=o.createMediaStreamSource(a),u=new AudioWorkletNode(o,`dootle-mic`,{numberOfInputs:1,numberOfOutputs:1,channelCount:1}),d=o.createGain();d.gain.value=0,s.connect(u).connect(d).connect(o.destination);let f=new h(_/o.sampleRate),p=g/2/o.sampleRate;u.port.onmessage=r=>{let i=r.data,a=l(i),s=a>0?c(i,o.sampleRate):null;t==null||t(a,s);let u=f.feed(s,a);u&&e({midi:u.midi,t:n()-u.ago-p})};let m=!1;return{stop(){if(!m){m=!0,u.port.onmessage=null,s.disconnect(),u.disconnect(),d.disconnect();for(let e of a.getTracks())e.stop()}}}}export{d as a,a as c,m as i,y as n,f as o,p as r,u as s,x as t};
